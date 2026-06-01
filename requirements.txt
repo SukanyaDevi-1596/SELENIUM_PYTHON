@@ -1,0 +1,9 @@
+selenium
+pytest
+pytest-html
+pytest-xdist
+allure-pytest
+requests
+webdriver-manager
+python-dotenv
+jsonschema
